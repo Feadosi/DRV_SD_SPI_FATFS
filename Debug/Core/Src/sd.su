@@ -1,0 +1,14 @@
+../Core/Src/sd.c:39:9:SD_Init	40	static
+../Core/Src/sd.c:119:6:SD_SPI_SendByte	16	static
+../Core/Src/sd.c:132:6:SD_SPI_Release	8	static
+../Core/Src/sd.c:144:9:SD_SPI_ReceiveByte	16	static
+../Core/Src/sd.c:158:9:SD_SPI_WriteRead	32	static
+../Core/Src/sd.c:177:16:SD_Cmd	24	static
+../Core/Src/sd.c:231:9:SD_ReadBlock	32	static
+../Core/Src/sd.c:264:9:SD_WriteBlock	24	static
+../Core/Src/sd.c:303:9:SD_SPI_WaitReady	16	static
+../Core/Src/sd.c:327:13:SD_Error	8	static
+../Core/Src/sd.c:341:6:SD_ReadFile	8840	static
+../Core/Src/sd.c:403:6:SD_WriteFile	8864	static
+../Core/Src/sd.c:448:6:SD_ReadDirectory	4528	static
+../Core/Src/sd.c:506:6:DrawBitmapFromSdCard	8352	static
